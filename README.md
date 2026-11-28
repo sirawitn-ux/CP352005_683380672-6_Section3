@@ -20,11 +20,11 @@
 **สถานะ:** 🟢 Completed &nbsp;|&nbsp; 🟡 In Progress / Pending &nbsp;|&nbsp; ⚪ Not Started
 
 ### 1. การบ้าน (Assignments)
-| รหัสงาน | หัวข้องาน | โฟลเดอร์ส่งงาน |
-| :---: | :--- | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | [ASSIGNMENTS](ASSIGNMENTS/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | [ASSIGNMENTS](ASSIGNMENTS/) |
-| **ASS03** | Assignment 3: Switching & VLANs | [ASSIGNMENTS](ASSIGNMENTS/) |
+| รหัส | หัวข้อ | ไฟล์ | สถานะ | ลิงก์ |
+| :---: | :--- | :---: | :---: | :---: |
+| **ASS01** | Assignment 1: Introduction to Network Topology | - | ⚪ Not Started | [ASSIGNMENTS](ASSIGNMENTS/) |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | - | ⚪ Not Started | [ASSIGNMENTS](ASSIGNMENTS/) |
+| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | [ASSIGNMENTS](ASSIGNMENTS/) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัส | หัวข้อปฏิบัติการ | ไฟล์ | สถานะ | ลิงก์ |
