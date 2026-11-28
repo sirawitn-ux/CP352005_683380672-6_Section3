@@ -22,8 +22,8 @@
 ### 1. การบ้าน (Assignments)
 | รหัส | หัวข้อ | ไฟล์ | สถานะ | ลิงก์ |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | - | ⚪ Not Started | [ASSIGNMENTS](ASSIGNMENTS/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | - | ⚪ Not Started | [ASSIGNMENTS](ASSIGNMENTS/) |
+| **ASS01** | Assignment 1: Introduction to Network Topology | PDF | 🟢 Completed | [ASSIGNMENTS](ASSIGNMENTS/ASS01) |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF | 🟢 Completed| [ASSIGNMENTS](ASSIGNMENTS/ASS02) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | [ASSIGNMENTS](ASSIGNMENTS/) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
