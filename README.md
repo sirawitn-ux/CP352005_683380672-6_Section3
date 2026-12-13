@@ -30,7 +30,7 @@
 | รหัส | หัวข้อปฏิบัติการ | ไฟล์ | สถานะ | ลิงก์ |
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | PDF , pkt | 🟢 Completed | [LABORATORY](LABORATORY/Lab01) / .[เล่นเกม](https://estlol.itch.io/t)|
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | 🟡 In Progress | [LABORATORY](LABORATORY/) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | PDF , Cisco | 🟢 Completed| [LABORATORY](LABORATORY/Lab02) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | หลักสูตร / สถาบัน | สถานะ | เอกสาร |
