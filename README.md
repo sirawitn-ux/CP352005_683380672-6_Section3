@@ -31,6 +31,7 @@
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | PDF , pkt | 🟢 Completed | [LABORATORY](LABORATORY/Lab01) / .[เล่นเกม](https://estlol.itch.io/t)|
 | **LAB02** | Lab 2: IP Addressing & Configuration | PDF , Cisco | 🟢 Completed| [LABORATORY](LABORATORY/Lab02) |
+| **LAB03** | Lab 3: MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | PDF | 🟢 Completed| [LABORATORY](LABORATORY/Lab03) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | หลักสูตร / สถาบัน | สถานะ | เอกสาร |
